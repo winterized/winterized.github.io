@@ -149,7 +149,7 @@ function Rotator({ words }) {
 // straight back into this HTML file. (Block must be valid JSON.)
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "theme": "ink",
-  "typography": "sans",
+  "typography": "mix",
   "accent": "#e9b384",
   "lang": "en",
   "warmth": true
